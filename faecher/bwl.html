@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notizen</title>
+  <link rel="stylesheet" href="/public/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <img src="/images.png" alt="Logo" class="navbar-logo">
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="/public/index.html">Vorhandene Notizen</a>
+      <a href="/public/upload.html">Neue Notiz</a>
+      <div class="dropdown">
+        <button class="dropbtn">Kategorien ▾</button>
+        <div class="dropdown-content">
+          <a href="/public/index.html" data-category="alle">Alle</a>
+          <a href="/faecher/programmieren.html" data-category="programmieren">Programmieren</a>
+          <a href="/faecher/softwareengineering.html" data-category="softwareengineering">Softwareengineering</a>
+          <a href="/faecher/bwl.html" data-category="bwl">BWL</a>
+          <a href="/faecher/it.html" data-category="grundlagenIT">Grundlagen der IT</a>
+          <a href="/faecher/recht.html" data-category="recht">Recht</a>
+          <a href="/faecher/marketing.html" data-category="marketing">Marketing</a>
+          <a href="/faecher/mathe.html" data-category="mathe">Mathe</a>
+          <a href="/faecher/mckinsey.html" data-category="mckinsey">McKinsey</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>BWL</h1>
+
+    <section class="card">
+      <a class="btn btn-primary" href="upload.html">Neue Notiz hochladen</a>
+      <h2>Verfügbare Notizen:</h2>
+      <ul>
+        <li>Testdatei <a class="file-link" href="/uploads/text.txt" download="/uploads/text.txt">Download</a></li>
+      </ul>
+      
+    </section>
+  </main>
+</body>
+</html>
