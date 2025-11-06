@@ -83,6 +83,13 @@ body {
   opacity: 0;
 }
 
+.dropdown:focus-within .dropdown-content{
+  transform: scaleY(1);
+  opacity: 1;
+  display:block;
+}
+
+
 .dropdown-content a{
   color:#111;
   padding:10px 14px;
@@ -124,6 +131,7 @@ body {
   color:white;
   box-shadow: 0 8px 18px rgba(181,28,28,0.28);
   border: none;
+
 }
 .btn-primary:hover{
   box-shadow: 0 6px 14px rgba(181,28,28,0.25);
@@ -156,18 +164,22 @@ body {
   border-radius: 8px;
   cursor: pointer;
   font-weight: 600;
-        
+
   box-shadow: 0 8px 18px rgba(181, 28, 28, 0.28);
 }
+
+.filebuttonhdn:focus + .file-btn {
+  outline:auto
+}
+
 .file-btn:hover {
   box-shadow: 0 6px 14px rgba(181, 28, 28, 0.25);
   transform: translateY(-2px);
 }
-
-
-
-.wrapper input[type="file"] {
-  display:none;
+.filebuttonhdn {
+  opacity: 0;
+  height: 0px;
+  width: 0px;
 }
 .wrapper{
   position:relative;
