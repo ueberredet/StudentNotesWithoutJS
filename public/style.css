@@ -9,7 +9,16 @@ h1 {
   --glass-border: rgba(255, 255, 255, 0.08);
   --card-bg: rgba(255, 255, 255, 0.9);
   --card-bg-glass: rgba(255, 255, 255, 0.78);
+  --contrastmodeback: rgba(0,0,0);
+  --contrastmodetext: rgba(255,255,255);
 }
+.contrastlabel{
+  color:white
+}
+input[type="checkbox"]:checked{
+  
+}
+
 
 html {
   height: 100%;
