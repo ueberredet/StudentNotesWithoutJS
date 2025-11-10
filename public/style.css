@@ -12,11 +12,9 @@ h1 {
   --contrastmodeback: rgba(0,0,0);
   --contrastmodetext: rgba(255,255,255);
 }
+
 .contrastlabel{
   color:white
-}
-input[type="checkbox"]:checked{
-  
 }
 
 
@@ -201,9 +199,4 @@ body {
   opacity: 0;
   height: 0px;
   width: 0px;
-}
-
-.wrapper {
-  position: relative;
-  display: inline-block;
 }
