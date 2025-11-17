@@ -21,19 +21,37 @@ h1 {
 html {
   height: 100%;
 }
-
-body {
-  font-family: "Segoe UI";
+main {
+  position: relative;
+  min-height: 100vh;
+  z-index: 0;
+}
+main::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1; 
+  pointer-events: none;
   background: linear-gradient(44deg,
       rgba(255, 0, 0, 1) 0%,
       rgba(158, 0, 0, 1) 33%,
       rgba(61, 20, 20, 1) 76%,
       rgba(0, 0, 0, 1) 100%);
+  transition: background 220ms ease, opacity 220ms ease;
+}
+input#contrast:checked ~ main::before {
+  background: linear-gradient(180deg, #000 0%, #000 100%);
+  opacity: 1;
+}
+body {
+  font-family: "Segoe UI";
+  background: #000;
   color: #111;
 }
 
 .navbar {
   position: relative;
+  z-index: 20;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -200,3 +218,58 @@ body {
   height: 0px;
   width: 0px;
 }
+
+input#contrast:checked ~ .navbar {
+  background: var(--contrastmodeback) !important;
+  border-color: var(--contrastmodetext) !important;
+  box-shadow: none !important;
+}
+
+input#contrast:checked ~ .navbar .nav-links a,
+input#contrast:checked ~ .navbar .dropbtn,
+input#contrast:checked ~ .navbar .contrastlabel {
+  color: var(--contrastmodetext) !important;
+}
+
+
+input#contrast:checked ~ main {
+  background: var(--contrastmodeback) !important;
+  color: var(--contrastmodetext) !important;
+  min-height: 100vh;
+}
+
+input#contrast:checked ~ main .card {
+  background: transparent !important;
+  color: var(--contrastmodetext) !important;
+  border: 2px solid var(--contrastmodetext) !important;
+  box-shadow: none !important;
+}
+
+input#contrast:checked ~ main a,
+input#contrast:checked ~ main .file-link,
+input#contrast:checked ~ main .btn {
+  color: rgb(255, 255, 255) !important;
+  background: transparent !important;
+  border: 1px solid var(--contrastmodetext) !important;
+}
+
+input#contrast:checked ~ main .btn-primary {
+  background: rgb(255, 255, 255) !important;
+  color: black !important;
+  box-shadow: none !important;
+}
+
+input#contrast:checked ~ main input,
+input#contrast:checked ~ main select,
+input#contrast:checked ~ main textarea {
+  background: #000 !important;
+  color: var(--contrastmodetext) !important;
+  border: 1px solid var(--contrastmodetext) !important;
+}
+
+input#contrast:checked ~ .navbar .dropdown-content {
+  background: var(--contrastmodeback) !important;
+  color: var(--contrastmodetext) !important;
+  border: 1px solid var(--contrastmodetext) !important;
+}
+
